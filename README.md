@@ -11,7 +11,7 @@ struct Student {
     float marks;
 };
 
-vector<Student> students;
+vector<Student> students; 
 
 void addStudent() {
     Student s;
