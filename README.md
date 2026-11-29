@@ -6,7 +6,7 @@
 using namespace std;
          
 struct Student {
-    int roll;
+    int roll; 
     string name;
     float marks;
 };
