@@ -14,7 +14,7 @@ struct Student {
 vector<Student> students;            
 
 void addStudent() {  
-    Student s;    
+    Student s;     
  
     cout << "\nEnter Roll Number: ";
     cin >> s.roll;
