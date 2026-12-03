@@ -10,7 +10,7 @@ struct Student {
     string name; 
     float marks;
 };   
-  
+   
 vector<Student> students;            
 
 void addStudent() { 
