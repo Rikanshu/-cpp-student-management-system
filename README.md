@@ -5,7 +5,7 @@
 #include <string>
 using namespace std;
            
-struct Student { 
+struct Student {  
     int roll; 
     string name;     
     float marks;  
