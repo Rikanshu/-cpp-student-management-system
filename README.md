@@ -12,7 +12,7 @@ struct Student {
 };      
    
 vector<Student> students;             
-  
+   
 void addStudent() {  
     Student s;       
      
