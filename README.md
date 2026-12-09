@@ -8,7 +8,7 @@ using namespace std;
 struct Student {   
     int roll; 
     string name;     
-    float marks;  
+    float marks;   
 };      
    
 vector<Student> students;             
