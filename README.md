@@ -13,7 +13,7 @@ struct Student {
    
 vector<Student> students;             
    
-void addStudent() {  
+void addStudent() {   
     Student s;       
      
     cout << "\nEnter Roll Number: ";
