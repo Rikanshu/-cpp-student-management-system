@@ -9,7 +9,7 @@ struct Student {
     int roll; 
     string name;      
     float marks;     
-};      
+};       
    
 vector<Student> students;             
    
