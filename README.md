@@ -3,7 +3,7 @@
 #include <iostream>
 #include <vector>  
 #include <string>
-using namespace std;
+using namespace std; 
            
 struct Student {    
     int roll; 
