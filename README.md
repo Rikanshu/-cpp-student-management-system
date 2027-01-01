@@ -39,7 +39,7 @@ void addStudent() {
     cout << "Student Added Successfully!\n";
 }
 
-void displayStudents() {
+void displayStudents() { 
     if (students.empty()) {
         cout << "\nNo student records found.\n";
         return;
